@@ -1,0 +1,37 @@
+{
+  "name": "zotero-summary",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only Zotero collection synchronization, portable summaries, CLI, and local web UI.",
+  "bin": {
+    "zotero-summary": "dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md"
+  ],
+  "type": "module",
+  "scripts": {
+    "cli": "vp exec tsx src/cli.ts",
+    "sync:full": "vp exec tsx src/cli.ts --json sync run --full",
+    "start": "vp node dist/cli.mjs serve"
+  },
+  "dependencies": {
+    "better-sqlite3": "12.11.1",
+    "commander": "15.0.0",
+    "fastify": "5.10.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "7.6.13",
+    "@types/node": "26.1.1",
+    "tsx": "4.23.0",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@11.7.0"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Use Zotero Summaries"
+  short_description: "Query portable Zotero summaries and research context"
+  default_prompt: "Use $use-zotero-summaries to synchronize Zotero, inspect Summary status, and safely process grounded collection summaries in bottom-up batches until the run is complete or bounded recovery is exhausted."

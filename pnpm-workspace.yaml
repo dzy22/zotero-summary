@@ -1,0 +1,15 @@
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+storeDir: .local/pnpm-store
+confirmModulesPurge: false
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@0.2.4
+  vite-plus: 0.2.4
+overrides:
+  vite: "catalog:"
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
